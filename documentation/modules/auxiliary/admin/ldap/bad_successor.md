@@ -15,7 +15,7 @@ privilege user, and another action for requesting the kerberos tickets needed to
 escalation.
 
 ## Setup
-- Download the Windows Server 2025 .iso`
+- Download the Windows Server 2025 .iso
 - Install a new Windows Server 2025 instance.
 - Rename the computer to `DC1` and hardcode the IP address.
 - Promote the server to a domain controller for a new forest (e.g., `msf.local`).
