@@ -36,6 +36,7 @@ module Rex
 
 
           def initialize(name, realm, nonce, dmsa: false)
+            puts 'testttttttttt'
             self.nonce = nonce
             # Set cname name_type based on dMSA flag
             self.cname = Rex::Proto::Kerberos::Model::PrincipalName.new(

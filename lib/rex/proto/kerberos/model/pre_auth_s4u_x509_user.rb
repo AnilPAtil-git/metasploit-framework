@@ -17,6 +17,7 @@ module Rex
           require 'openssl'
 
             def get_checksum(key, data)
+              puts 'testttttttttt'
               checksum_type = Rex::Proto::Kerberos::Crypto::Checksum::SHA1_AES256
               cksum_key_usage = Rex::Proto::Kerberos::Crypto::KeyUsage::PA_S4U_X509_USER
               checksummer = Rex::Proto::Kerberos::Crypto::Checksum::from_checksum_type(checksum_type)
